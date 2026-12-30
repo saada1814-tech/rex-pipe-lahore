@@ -1,0 +1,37 @@
+#smart-boq{background:linear-gradient(135deg,#eaf4ed 0%,#f9fbfa 70%);padding:56px 0;border-top:1px solid #d3e4d7}
+#smart-boq .boq-head{max-width:830px}#smart-boq .boq-head h2{margin:12px 0 14px}#smart-boq .boq-head p{color:#4a6655;line-height:1.65}
+.boq-privacy{background:#e5f1e7;color:#214d34;border:1px solid #c7e1ce;border-radius:10px;padding:12px 16px;font-size:14px;font-weight:bold;margin:16px 0}
+.boq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:20px}
+.boq-pane{background:#fff;border:1px solid #d5e4d9;box-shadow:0 7px 24px #163d2210;border-radius:12px;padding:20px;min-width:0}
+.boq-pane h3{font-size:24px;text-transform:none;margin:0 0 12px}
+.boq-drop{display:grid;gap:10px;border:2px dashed #a9c9b2;border-radius:10px;background:#f6fbf7;min-height:148px;padding:16px;align-content:center;color:#234b34;text-align:center}
+.boq-drop.drag{background:#e0f3e4;border-color:#00743e}
+.boq-drop input{max-width:100%;font-size:13px}
+.boq-muted{color:#617568;font-size:13px;line-height:1.5}
+.boq-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;font-size:14px;font-weight:bold;border-radius:6px;background:#006335;color:white;border:0;cursor:pointer;text-decoration:none;gap:7px}
+.boq-btn:hover{background:#00512b;color:white}.boq-btn:disabled{background:#9ba9a0;cursor:not-allowed}
+.boq-secondary{background:#eef6ef;color:#24643c;border:1px solid #c1dcc8}.boq-secondary:hover{background:#d9eddf;color:#124522}
+.boq-row-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.boq-status{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;margin:14px 0;background:#e7f3eb;color:#245637;border-radius:8px;font-weight:bold;font-size:14px}
+.boq-status.error{background:#fff0ef;color:#9f2b22}
+#smart-boq [hidden]{display:none!important}
+.boq-review{background:white;border:1px solid #d5e4d9;border-radius:12px;padding:20px;margin-top:22px}
+.boq-review h3{font-size:26px;margin:0 0 8px;text-transform:none}
+.boq-review-list{display:grid;gap:14px;max-height:none}
+.boq-item{border:1px solid #d8e7dc;border-radius:10px;padding:16px;min-width:0}
+.boq-item.boq-needs{border-inline-start:4px solid #d99a24}
+.boq-line-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.boq-line-top b{display:block;font-size:15px;color:#244c34}
+.boq-badge{padding:4px 9px;border-radius:999px;color:#1f6537;background:#e4f3e8;font-size:12px;font-weight:bold;display:inline-block}
+.boq-badge.warn{background:#fff1d7;color:#855e11}
+.boq-field{display:grid;gap:6px;margin:8px 0;color:#264a35;font-size:12px;font-weight:bold}
+.boq-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.boq-field input,.boq-field select,.boq-field textarea{min-width:0;padding:10px;max-width:100%;font-size:14px;width:100%}
+.boq-item details{margin:8px 0;color:#4b6051;font-size:13px}.boq-item details>summary{cursor:pointer;font-weight:bold;display:block}
+.boq-item details pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f8f5;padding:10px;border-radius:6px}
+.boq-check{display:flex;align-items:flex-start;gap:8px;font-size:13px;margin:12px 0;line-height:1.4}.boq-check input{width:auto;margin-top:2px;accent-color:#006335}
+.boq-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.boq-counts div{background:#f2f8f3;padding:12px;border-radius:8px;border:1px solid #d5e4d9}.boq-counts b{font:700 24px Barlow,Arial;color:#006335;display:block}.boq-counts span{font-size:12px}
+.boq-list-summary{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+#smart-boq :focus-visible{outline:3px solid #00884a;outline-offset:2px}
+@media(max-width:860px){.boq-grid{grid-template-columns:1fr}.boq-fields{grid-template-columns:repeat(2,minmax(0,1fr))}#smart-boq{padding:40px 0}.boq-pane,.boq-review{padding:15px}}
+@media(max-width:430px){.boq-fields{grid-template-columns:1fr}.boq-row-actions .boq-btn{flex:1}.boq-pane,.boq-review{padding:12px}.boq-item{padding:11px}.boq-counts div{padding:8px}}

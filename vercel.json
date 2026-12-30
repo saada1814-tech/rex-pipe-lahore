@@ -1,0 +1,1 @@
+{"builds":[{"src":"*","use":"@vercel/static"},{"src":"assets/**/*","use":"@vercel/static"},{"src":"vendor/**/*","use":"@vercel/static"}]}
